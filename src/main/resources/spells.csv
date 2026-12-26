@@ -1,0 +1,200 @@
+# Spellbook|name|rune requirements (two-letter rune code followed by quantity)
+# Data: https://oldschool.runescape.wiki/w/List_of_spells (15 September 2026)
+# St=standard, An=ancient, Lu=lunar, Ar=arceuus
+# Ai=air, As=astral, Ea=earth, Wa=water, Fi=fire, Mi=mind, Bo=body,
+# Ch=chaos, Co=cosmic, Na=nature, La=law, De=death, Bl=blood, So=soul, Wr=wrath
+St|Wind Strike|Ai1,Mi1
+St|Confuse|Ea2,Wa3,Bo1
+St|Enchant Crossbow Bolt (Opal)|Ai2,Co1
+St|Water Strike|Ai1,Wa1,Mi1
+St|Lvl-1 Enchant|Wa1,Co1
+St|Enchant Crossbow Bolt (Sapphire)|Wa1,Co1,Mi1
+St|Earth Strike|Ai1,Ea2,Mi1
+St|Weaken|Ea2,Wa3,Bo1
+St|Fire Strike|Ai2,Fi3,Mi1
+St|Enchant Crossbow Bolt (Jade)|Ea2,Co1
+St|Bones to Bananas|Ea2,Wa2,Na1
+St|Wind Bolt|Ai2,Ch1
+St|Curse|Ea3,Wa2,Bo1
+St|Bind|Ea3,Wa3,Na2
+St|Low Level Alchemy|Fi3,Na1
+St|Water Bolt|Ai2,Wa2,Ch1
+St|Enchant Crossbow Bolt (Pearl)|Wa2,Co1
+St|Varrock Teleport|Ai3,Fi1,La1
+St|Lvl-2 Enchant|Ai3,Co1
+St|Enchant Crossbow Bolt (Emerald)|Ai3,Co1,Na1
+St|Earth Bolt|Ai2,Ea3,Ch1
+St|Enchant Crossbow Bolt (Red Topaz)|Fi2,Co1
+St|Lumbridge Teleport|Ai3,Ea1,La1
+St|Telekinetic Grab|Ai1,La1
+St|Fire Bolt|Ai3,Fi4,Ch1
+St|Falador Teleport|Ai3,Wa1,La1
+St|Crumble Undead|Ai2,Ea2,Ch1
+St|Teleport to House|Ai1,Ea1,La1
+St|Wind Blast|Ai3,De1
+St|Monster Inspect|Bo2,Mi2
+St|Superheat Item|Fi4,Na1
+St|Camelot Teleport|Ai5,La1
+St|Water Blast|Ai3,Wa3,De1
+St|Kourend Castle Teleport|Fi1,Wa1,La2
+St|Lvl-3 Enchant|Fi5,Co1
+St|Enchant Crossbow Bolt (Ruby)|Fi5,Bl1,Co1
+St|Iban Blast|Fi5,De1
+St|Snare|Ea4,Wa4,Na3
+St|Magic Dart|De1,Mi4
+St|Ardougne Teleport|Wa2,La2
+St|Earth Blast|Ai3,Ea4,De1
+St|Civitas illa Fortis Teleport|Ea1,Fi1,La2
+St|High Level Alchemy|Fi5,Na1
+St|Charge Water Orb|Wa30,Co3
+St|Summon Boat|Ea1,Wa1,La2
+St|Lvl-4 Enchant|Ea10,Co1
+St|Enchant Crossbow Bolt (Diamond)|Ea10,Co1,La2
+St|Watchtower Teleport|Ea2,La2
+St|Fire Blast|Ai4,Fi5,De1
+St|Charge Earth Orb|Ea30,Co3
+St|Bones to Peaches|Ea2,Wa4,Na2
+St|Saradomin Strike|Ai4,Fi2,Bl2
+St|Flames of Zamorak|Ai1,Fi4,Bl2
+St|Claws of Guthix|Ai4,Fi1,Bl2
+St|Trollheim Teleport|Fi2,La2
+St|Wind Wave|Ai5,Bl1
+St|Charge Fire Orb|Fi30,Co3
+St|Ape Atoll Teleport|Fi2,Wa2,La2
+St|Water Wave|Ai5,Wa7,Bl1
+St|Charge Air Orb|Ai30,Co3
+St|Vulnerability|Ea5,Wa5,So1
+St|Teleport to Boat|Ea2,Wa2,La2
+St|Lvl-5 Enchant|Ea15,Wa15,Co1
+St|Enchant Crossbow Bolt (Dragonstone)|Ea15,Co1,So1
+St|Earth Wave|Ai5,Ea7,Bl1
+St|Enfeeble|Ea8,Wa8,So1
+St|Teleother Lumbridge|Ea1,La1,So1
+St|Fire Wave|Ai5,Fi7,Bl1
+St|Entangle|Ea5,Wa5,Na4
+St|Stun|Ea12,Wa12,So1
+St|Charge|Ai3,Fi3,Bl3
+St|Wind Surge|Ai7,Wr1
+St|Teleother Falador|Wa1,La1,So1
+St|Water Surge|Ai7,Wa10,Wr1
+St|Tele Block|Ch1,De1,La1
+St|Teleport to Target|Ch1,De1,La1
+St|Lvl-6 Enchant|Ea20,Fi20,Co1
+St|Enchant Crossbow Bolt (Onyx)|Fi20,Co1,De1
+St|Teleother Camelot|La1,So2
+St|Earth Surge|Ai7,Ea10,Wr1
+St|Lvl-7 Enchant|Bl20,Co1,So20
+St|Fire Surge|Ai7,Fi10,Wr1
+An|Smoke Rush|Ai1,Fi1,Ch2,De2
+An|Shadow Rush|Ai1,Ch2,De2,So1
+An|Paddewwa Teleport|Ai1,Fi1,La2
+An|Blood Rush|Bl1,Ch2,De2
+An|Ice Rush|Wa2,Ch2,De2
+An|Senntisten Teleport|La2,So1
+An|Smoke Burst|Ai2,Fi2,Ch4,De2
+An|Shadow Burst|Ai1,Ch4,De2,So2
+An|Kharyrll Teleport|Bl1,La2
+An|Blood Burst|Bl2,Ch4,De2
+An|Ice Burst|Wa4,Ch4,De2
+An|Lassar Teleport|Wa4,La2
+An|Smoke Blitz|Ai2,Fi2,Bl2,De2
+An|Shadow Blitz|Ai2,Bl2,De2,So2
+An|Dareeyak Teleport|Ai2,Fi3,La2
+An|Blood Blitz|Bl4,De2
+An|Ice Blitz|Wa3,Bl2,De2
+An|Carrallanger Teleport|La2,So2
+An|Teleport to Target|Ch1,De1,La1
+An|Smoke Barrage|Ai4,Fi4,Bl2,De4
+An|Shadow Barrage|Ai4,Bl2,De4,So3
+An|Annakarl Teleport|Bl2,La2
+An|Blood Barrage|Bl4,De4,So1
+An|Ice Barrage|Wa6,Bl2,De4
+An|Ghorrock Teleport|Wa8,La2
+Lu|Bake Pie|Fi5,Wa4,As1
+Lu|Geomancy|Ea8,As3,Na3
+Lu|Cure Plant|Ea8,As1
+Lu|Monster Examine|As1,Co1,Mi1
+Lu|Astral Contact|Ai2,As1,Co1
+Lu|Cure Other|Ea10,As1,La1
+Lu|Humidify|Fi1,Wa3,As1
+Lu|Moonclan Teleport|Ea2,As2,La1
+Lu|Tele Group Moonclan|Ea4,As2,La1
+Lu|Cure Me|As2,Co2,La1
+Lu|Ourania Teleport|Ea6,As2,La1
+Lu|Hunter Kit|Ea2,As2
+Lu|Waterbirth Teleport|Wa1,As2,La1
+Lu|Tele Group Waterbirth|Wa5,As2,La1
+Lu|Cure Group|As2,Co2,La2
+Lu|Stat Spy|As2,Bo5,Co1
+Lu|Barbarian Teleport|Fi3,As2,La2
+Lu|Tele Group Barbarian|Fi6,As2,La2
+Lu|Spin Flax|Ai5,As1,Na2
+Lu|Superglass Make|Ai10,Fi6,As2
+Lu|Tan Leather|Fi5,As2,Na1
+Lu|Khazard Teleport|Wa4,As2,La2
+Lu|Tele Group Khazard|Wa8,As2,La2
+Lu|Dream|As2,Bo5,Co1
+Lu|String Jewellery|Ea10,Wa5,As2
+Lu|Stat Restore Pot Share|Ea10,Wa10,As2
+Lu|Magic Imbue|Fi7,Wa7,As2
+Lu|Fertile Soil|Ea15,As3,Na2
+Lu|Boost Potion Share|Ea12,Wa10,As3
+Lu|Fishing Guild Teleport|Wa10,As3,La3
+Lu|Teleport to Target|Ch1,De1,La1
+Lu|Tele Group Fishing Guild|Wa14,As3,La3
+Lu|Plank Make|Ea15,As2,Na1
+Lu|Catherby Teleport|Wa10,As3,La3
+Lu|Tele Group Catherby|Wa15,As3,La3
+Lu|Recharge Dragonstone|Wa4,As1,So1
+Lu|Ice Plateau Teleport|Wa8,As3,La3
+Lu|Tele Group Ice Plateau|Wa16,As3,La3
+Lu|Energy Transfer|As3,La2,Na1
+Lu|Heal Other|As3,Bl1,La3
+Lu|Vengeance Other|Ea10,As3,De2
+Lu|Vengeance|Ea10,As4,De2
+Lu|Heal Group|As4,Bl3,La6
+Lu|Spellbook Swap|As3,Co2,La1
+Ar|Arceuus Library Teleport|Ea2,La1
+Ar|Basic Reanimation|Bo4,Na2
+Ar|Draynor Manor Teleport|Ea1,Wa1,La1
+Ar|Battlefront Teleport|Ea1,Fi1,La1
+Ar|Mind Altar Teleport|La1,Mi2
+Ar|Respawn Teleport|La1,So1
+Ar|Ghostly Grasp|Ai4,Ch1
+Ar|Resurrect Lesser Ghost|Ai10,Co1,Mi5
+Ar|Resurrect Lesser Skeleton|Ai10,Co1,Mi5
+Ar|Resurrect Lesser Zombie|Ai10,Co1,Mi5
+Ar|Salve Graveyard Teleport|La1,So2
+Ar|Adept Reanimation|Bo4,Na3,So1
+Ar|Inferior Demonbane|Fi3,Ch1
+Ar|Shadow Veil|Ea5,Fi5,Co5
+Ar|Fenkenstrain's Castle Teleport|Ea1,La1,So1
+Ar|Dark Lure|De1,Na1
+Ar|Skeletal Grasp|Ea8,De1
+Ar|Resurrect Superior Ghost|Ea10,Co1,De5
+Ar|Resurrect Superior Skeleton|Ea10,Co1,De5
+Ar|Resurrect Superior Zombie|Ea10,Co1,De5
+Ar|Mark of Darkness|Co1,So1
+Ar|West Ardougne Teleport|La2,So2
+Ar|Superior Demonbane|Fi5,So1
+Ar|Lesser Corruption|De1,So2
+Ar|Harmony Island Teleport|La1,Na1,So1
+Ar|Vile Vigour|Ai3,So1
+Ar|Degrime|Ea4,Na2
+Ar|Cemetery Teleport|Bl1,La1,So1
+Ar|Expert Reanimation|Bl1,Na3,So2
+Ar|Ward of Arceuus|Co1,Na2,So4
+Ar|Resurrect Greater Ghost|Fi10,Bl5,Co1
+Ar|Resurrect Greater Skeleton|Fi10,Bl5,Co1
+Ar|Resurrect Greater Zombie|Fi10,Bl5,Co1
+Ar|Resurrect Crops|Ea25,Bl8,Na12,So8
+Ar|Undead Grasp|Fi12,Bl1
+Ar|Death Charge|Bl1,De1,So1
+Ar|Dark Demonbane|Fi7,So2
+Ar|Barrows Teleport|Bl1,La2,So2
+Ar|Demonic Offering|So1,Wr1
+Ar|Greater Corruption|Bl1,So3
+Ar|Teleport to Target|Ch1,De1,La1
+Ar|Master Reanimation|Bl2,Na4,So4
+Ar|Ape Atoll Teleport|Bl2,La2,So2
+Ar|Sinister Offering|Bl1,Wr1
