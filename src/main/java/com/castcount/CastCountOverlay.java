@@ -56,11 +56,12 @@ final class CastCountOverlay extends Overlay
         }
 
         int spellbook = client.getVarbitValue(Varbits.SPELLBOOK);
-        RuneStock runes = runeReader.read(config.runeSource());
+        RuneStock runes = runeReader.read(config.runeSource(), config.includeStaves());
         Font previousFont = graphics.getFont();
         Color previousColor = graphics.getColor();
         Shape previousClip = graphics.getClip();
-        graphics.setFont(FontManager.getRunescapeSmallFont());
+        Font countFont = FontManager.getRunescapeSmallFont();
+        graphics.setFont(countFont);
         graphics.clip(visibleArea);
 
         for (int child = 0; child <= LAST_CHILD; child++)
@@ -81,12 +82,13 @@ final class CastCountOverlay extends Overlay
             {
                 continue;
             }
-            int casts = runes.casts(cost);
+            long casts = runes.casts(cost);
             if (casts == 0)
             {
                 continue;
             }
-            String text = formatCount(casts);
+            String text = casts == Long.MAX_VALUE
+                ? (countFont.canDisplay('\u221e') ? "\u221e" : "inf") : formatCount(casts);
             int x = bounds.x + 1;
             int y = bounds.y + bounds.height - 2;
             graphics.setColor(Color.BLACK);
@@ -94,7 +96,8 @@ final class CastCountOverlay extends Overlay
             graphics.drawString(text, x + 1, y);
             graphics.drawString(text, x, y - 1);
             graphics.drawString(text, x, y + 1);
-            graphics.setColor(casts <= config.lowCastThreshold() ? LOW_CAST_COLOR : config.normalColor());
+            graphics.setColor(casts != Long.MAX_VALUE && casts <= config.lowCastThreshold()
+                ? LOW_CAST_COLOR : config.normalColor());
             graphics.drawString(text, x, y);
         }
 
@@ -104,11 +107,11 @@ final class CastCountOverlay extends Overlay
         return null;
     }
 
-    private static String formatCount(int count)
+    private static String formatCount(long count)
     {
         if (count < 1_000)
         {
-            return Integer.toString(count);
+            return Long.toString(count);
         }
         if (count < 10_000)
         {

@@ -1,16 +1,16 @@
 # Cast Count
 
-RuneLite plugin that places a small cast count in the bottom-left corner of each supported spell icon. The count updates from carried runes as inventory or rune pouch contents change.
+RuneLite plugin that places a small cast count in the bottom-left corner of each supported spell icon. The count updates as carried runes or the equipped staff changes.
 
 <img src="images/spellbook-overlay.jpg" alt="Spellbook icons with gold and red cast counts in their bottom-left corners" width="360">
 
 ## Configure
 
-In the plugin settings, choose **Inventory and rune pouch** (default), **Inventory only**, or **Rune pouch only**. Counts are warm gold by default, with a black outline for readability. Positive counts at or below the **Low cast threshold** turn red; the default is 150, and setting it to 0 disables the warning. You can change the normal count color.
+In the plugin settings, choose **Inventory and rune pouch** (default), **Inventory only**, or **Rune pouch only**. **Equipped staves** is enabled by default and counts unlimited runes supplied by the equipped weapon with any rune source. Counts are warm gold by default, with a black outline for readability. Positive counts at or below the **Low cast threshold** turn red; the default is 150, and setting it to 0 disables the warning. You can change the normal count color.
 
 The catalog includes rune-cost spells from the standard, ancient, lunar, and Arceuus spellbooks. Combination runes, sunfire runes, and aether runes contribute to the rune types they supply. Rune pouch contents count only while a rune pouch is in the inventory. Rune-free teleports have no count because runes do not limit them.
 
-The number describes the rune limit. Spells with zero available casts show no count. It does not account for equipped staves, Magic level, cooldowns, or other required items such as unpowered orbs. Counts of 1,000 or more are shortened to fit the icon (for example, `1.2k`).
+The number describes the rune limit. Elemental staves, combination staves, the Kodai wand, and the Twinflame staff supply their runes without a limit when equipped. If a staff supplies every required rune, the icon shows infinity. Spells with zero available casts show no count. The count does not account for Magic level, cooldowns, or other required items such as unpowered orbs. Counts of 1,000 or more are shortened to fit the icon (for example, `1.2k`).
 
 ## Build and test
 

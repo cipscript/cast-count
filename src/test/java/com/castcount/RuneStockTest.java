@@ -42,4 +42,16 @@ public class RuneStockTest
         assertEquals(SpellCatalog.cost(2, "Astral Contact"), SpellCatalog.cost(2, "Cast NPC Contact"));
         assertEquals(SpellCatalog.cost(0, "High Level Alchemy"), SpellCatalog.cost(0, "High Alchemy"));
     }
+
+    @Test
+    public void unlimitedCombinationRunesDoNotLimitOtherRunes()
+    {
+        RuneStock stock = new RuneStock();
+        stock.addUnlimited(RuneType.MIST);
+        Map<RuneType, Integer> cost = Map.of(RuneType.AIR, 5, RuneType.WATER, 2, RuneType.LAW, 1);
+        assertEquals(0, stock.casts(cost));
+        stock.add(ItemID.LAW_RUNE, 150);
+        assertEquals(150, stock.casts(cost));
+        assertEquals(Long.MAX_VALUE, stock.casts(Map.of(RuneType.AIR, 5, RuneType.WATER, 2)));
+    }
 }

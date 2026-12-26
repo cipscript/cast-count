@@ -3,6 +3,7 @@ package com.castcount;
 import net.runelite.api.Client;
 import net.runelite.api.EnumComposition;
 import net.runelite.api.EnumID;
+import net.runelite.api.EquipmentInventorySlot;
 import net.runelite.api.InventoryID;
 import net.runelite.api.Item;
 import net.runelite.api.ItemContainer;
@@ -27,9 +28,22 @@ final class RuneReader
         this.client = client;
     }
 
-    RuneStock read(RuneSource source)
+    RuneStock read(RuneSource source, boolean includeStaves)
     {
         RuneStock stock = new RuneStock();
+        if (includeStaves)
+        {
+            ItemContainer equipment = client.getItemContainer(InventoryID.EQUIPMENT);
+            if (equipment != null)
+            {
+                Item weapon = equipment.getItem(EquipmentInventorySlot.WEAPON.getSlotIdx());
+                if (weapon != null)
+                {
+                    stock.addUnlimited(StaffRunes.suppliedBy(weapon.getId()));
+                }
+            }
+        }
+
         ItemContainer inventory = client.getItemContainer(InventoryID.INVENTORY);
         if (inventory == null)
         {
