@@ -11,7 +11,7 @@ import com.google.inject.Provides;
 @PluginDescriptor(
     name = "Cast Count",
     description = "Shows the number casts left on spellbook icons based on runes carried",
-    tags = {"magic", "spells", "runes", "runepouch", "pouch", "overlay", "casts", "count"}
+    tags = {"magic", "spells", "runes", "runepouch", "pouch", "overlay", "casts", "count", "remaining", "left"}
 )
 public class CastCountPlugin extends Plugin
 {
