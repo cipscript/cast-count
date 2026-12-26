@@ -2,6 +2,8 @@
 
 RuneLite plugin that places a small cast count in the bottom-left corner of each supported spell icon. The count updates from carried runes as inventory or rune pouch contents change.
 
+<img src="images/spellbook-overlay.jpg" alt="Spellbook icons with gold and red cast counts in their bottom-left corners" width="360">
+
 ## Configure
 
 In the plugin settings, choose **Inventory and rune pouch** (default), **Inventory only**, or **Rune pouch only**. Counts are warm gold by default, with a black outline for readability. Positive counts at or below the **Low cast threshold** turn red; the default is 150, and setting it to 0 disables the warning. You can change the normal count color.
