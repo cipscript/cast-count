@@ -23,14 +23,32 @@ public interface CastCountConfig extends Config
         return true;
     }
 
-    @ConfigItem(keyName = "normalColor", name = "Count color", description = "Color of counts above the low cast threshold", position = 2)
+    @ConfigItem(keyName = "showCombat", name = "Combat spells", description = "Show counts on combat spells", position = 2)
+    default boolean showCombat()
+    {
+        return true;
+    }
+
+    @ConfigItem(keyName = "showUtility", name = "Utility spells", description = "Show counts on utility spells", position = 3)
+    default boolean showUtility()
+    {
+        return true;
+    }
+
+    @ConfigItem(keyName = "showTeleports", name = "Teleport spells", description = "Show counts on teleport spells", position = 4)
+    default boolean showTeleports()
+    {
+        return true;
+    }
+
+    @ConfigItem(keyName = "normalColor", name = "Count color", description = "Color of counts above the low cast threshold", position = 5)
     default Color normalColor()
     {
         return DEFAULT_COUNT_COLOR;
     }
 
     @Range(min = 0)
-    @ConfigItem(keyName = "lowCastThreshold", name = "Low cast threshold", description = "Positive counts at or below this number turn red; set to 0 to disable", position = 3)
+    @ConfigItem(keyName = "lowCastThreshold", name = "Low cast threshold", description = "Positive counts at or below this number turn red; set to 0 to disable", position = 6)
     default int lowCastThreshold()
     {
         return 150;

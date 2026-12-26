@@ -13,13 +13,41 @@ import java.util.Map;
 
 final class SpellCatalog
 {
-    private static final Map<String, Map<String, Map<RuneType, Integer>>> SPELLS = load();
+    private static final Map<String, Map<String, Spell>> SPELLS = load();
+
+    static final class Spell
+    {
+        private final SpellType type;
+        private final Map<RuneType, Integer> cost;
+
+        private Spell(SpellType type, Map<RuneType, Integer> cost)
+        {
+            this.type = type;
+            this.cost = Collections.unmodifiableMap(cost);
+        }
+
+        SpellType type()
+        {
+            return type;
+        }
+
+        Map<RuneType, Integer> cost()
+        {
+            return cost;
+        }
+    }
 
     private SpellCatalog()
     {
     }
 
     static Map<RuneType, Integer> cost(int spellbook, String name)
+    {
+        Spell spell = spell(spellbook, name);
+        return spell == null ? null : spell.cost();
+    }
+
+    static Spell spell(int spellbook, String name)
     {
         String book;
         switch (spellbook)
@@ -31,23 +59,23 @@ final class SpellCatalog
             default: return null;
         }
 
-        Map<String, Map<RuneType, Integer>> spells = SPELLS.get(book);
+        Map<String, Spell> spells = SPELLS.get(book);
         if (spells == null || name == null)
         {
             return null;
         }
         String key = normalize(name);
-        Map<RuneType, Integer> cost = spells.get(key);
-        if (cost == null && key.startsWith("cast "))
+        Spell spell = spells.get(key);
+        if (spell == null && key.startsWith("cast "))
         {
-            cost = spells.get(key.substring(5));
+            spell = spells.get(key.substring(5));
         }
-        return cost;
+        return spell;
     }
 
-    private static Map<String, Map<String, Map<RuneType, Integer>>> load()
+    private static Map<String, Map<String, Spell>> load()
     {
-        Map<String, Map<String, Map<RuneType, Integer>>> books = new HashMap<>();
+        Map<String, Map<String, Spell>> books = new HashMap<>();
         InputStream stream = SpellCatalog.class.getResourceAsStream("/spells.csv");
         if (stream == null)
         {
@@ -63,12 +91,21 @@ final class SpellCatalog
                     continue;
                 }
                 String[] fields = line.split("\\|", -1);
-                if (fields.length != 3)
+                if (fields.length != 4)
                 {
                     throw new IllegalStateException("Invalid spell: " + line);
                 }
+                SpellType type;
+                try
+                {
+                    type = SpellType.valueOf(fields[2]);
+                }
+                catch (IllegalArgumentException e)
+                {
+                    throw new IllegalStateException("Invalid spell type: " + line, e);
+                }
                 Map<RuneType, Integer> cost = new EnumMap<>(RuneType.class);
-                for (String requirement : fields[2].split(","))
+                for (String requirement : fields[3].split(","))
                 {
                     if (requirement.length() < 3)
                     {
@@ -83,7 +120,7 @@ final class SpellCatalog
                     cost.put(rune, quantity);
                 }
                 books.computeIfAbsent(fields[0], ignored -> new HashMap<>())
-                    .put(normalize(fields[1]), Collections.unmodifiableMap(cost));
+                    .put(normalize(fields[1]), new Spell(type, cost));
             }
         }
         catch (IOException e)
@@ -101,7 +138,7 @@ final class SpellCatalog
         return books;
     }
 
-    private static void alias(Map<String, Map<String, Map<RuneType, Integer>>> books,
+    private static void alias(Map<String, Map<String, Spell>> books,
         String book, String alias, String original)
     {
         books.get(book).put(normalize(alias), books.get(book).get(normalize(original)));

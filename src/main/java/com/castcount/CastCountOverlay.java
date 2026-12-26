@@ -6,7 +6,6 @@ import java.awt.Font;
 import java.awt.Graphics2D;
 import java.awt.Rectangle;
 import java.awt.Shape;
-import java.util.Map;
 import javax.inject.Inject;
 import net.runelite.api.Client;
 import net.runelite.api.GameState;
@@ -77,12 +76,12 @@ final class CastCountOverlay extends Overlay
             {
                 continue;
             }
-            Map<RuneType, Integer> cost = SpellCatalog.cost(spellbook, icon.getName());
-            if (cost == null)
+            SpellCatalog.Spell spell = SpellCatalog.spell(spellbook, icon.getName());
+            if (spell == null || !spell.type().enabled(config))
             {
                 continue;
             }
-            long casts = runes.casts(cost);
+            long casts = runes.casts(spell.cost());
             if (casts == 0)
             {
                 continue;
